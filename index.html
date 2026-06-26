@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EchoBeat | Music Player</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Background glow shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+
+    <section class="music-app">
+        <!-- Left: Main Player -->
+        <div class="player-card">
+            <div class="player-header">
+                <h1>EchoBeat</h1>
+                <p>Your Aesthetic Music Companion</p>
+            </div>
+
+            <!-- Album Cover -->
+            <div class="cover-wrapper">
+                <img src="images/cover1.jpg" alt="Song Cover" id="cover" />
+            </div>
+
+            <!-- Song Details -->
+            <div class="song-details">
+                <h2 id="song-title">Night Lo-fi</h2>
+                <p id="song-artist">Lo-fi Dreams</p>
+            </div>
+
+            <!-- Progress Section -->
+            <div class="progress-section">
+                <input type="range" id="progress" value="0" min="0" max="100" />
+                <div class="time-info">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="prevBtn">⏮</button>
+                <button class="control-btn play-btn" id="playBtn">▶</button>
+                <button class="control-btn" id="nextBtn">⏭</button>
+            </div>
+        </div>
+
+        <!-- Right: Playlist -->
+        <div class="playlist-card">
+            <div class="playlist-header">
+                <h2>Playlist</h2>
+                <p>3 curated mood tracks</p>
+            </div>
+
+            <div class="playlist">
+
+                <div class="playlist-item active" data-index="0">
+                    <img src="images/cover1.jpg" alt="Night Lo-fi">
+                    <div class="playlist-info">
+                        <h3>Night Lo-fi</h3>
+                        <p>Lo-fi Dreams</p>
+                    </div>
+                </div>
+
+                <div class="playlist-item" data-index="1">
+                    <img src="images/cover2.jpg" alt="Moonlight Piano">
+                    <div class="playlist-info">
+                        <h3>Moonlight Piano</h3>
+                        <p>Calm Notes</p>
+                    </div>
+                </div>
+
+                <div class="playlist-item" data-index="2">
+                    <img src="images/cover3.jpg" alt="Coastal Drift">
+                    <div class="playlist-info">
+                        <h3>Coastal Drift</h3>
+                        <p>Ocean Echoes</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audio" src="songs/song1.mp3"></audio>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
